@@ -37,7 +37,7 @@ await site.start()
     await dp.start_polling(bot)
   finally:
     await bot.session.close()
-
+await runner.cleanup()
 
 if __name__ == "__main__":
   try:
